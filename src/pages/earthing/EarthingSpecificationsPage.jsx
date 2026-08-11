@@ -68,12 +68,12 @@ export default function EarthingSpecificationsPage() {
   const breadcrumbs = [
     { name: locale === 'ar' ? 'الرئيسية' : 'Home', url: companyInfo.urls.website },
     { name: locale === 'ar' ? 'الخدمات' : 'Services', url: `${companyInfo.urls.website}/services` },
-    { name: locale === 'ar' ? 'مواصفات التأريض' : 'Earthing Specifications', url: `${companyInfo.urls.website}/services/earthing/specifications` },
+    { name: locale === 'ar' ? 'مواصفات التأريض' : 'Earthing Specifications', url: `${companyInfo.urls.website}/services/earthing-specifications` },
   ];
 
   return (
     <>
-      <SEOHead title={getTitleByPath('/services/earthing/specifications', locale)} description={d.seoDescription} url={`${companyInfo.urls.website}/services/earthing/specifications`} breadcrumbs={breadcrumbs} />
+      <SEOHead title={getTitleByPath('/services/earthing-specifications', locale)} description={d.seoDescription} url={`${companyInfo.urls.website}/services/earthing-specifications`} breadcrumbs={breadcrumbs} />
       <main className="bg-white">
         <section className="relative bg-gradient-to-br from-primary via-primary to-secondary min-h-[50vh] flex items-center overflow-hidden">
           <div className="container mx-auto px-4 py-20 relative z-10">
@@ -131,9 +131,9 @@ export default function EarthingSpecificationsPage() {
             <motion.div {...fadeInUp}>
               <div className="flex flex-wrap justify-center gap-4">
                 <p className="text-white/70 text-sm w-full mb-2">{locale === 'ar' ? 'خدمات تأريض ذات صلة' : 'Related Earthing Services'}</p>
-                <Link to="/services/earthing/industrial" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'تأريض صناعي' : 'Industrial Earthing'}</Link>
-                <Link to="/services/earthing/soil-resistance" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'قياس مقاومة التربة' : 'Soil Resistance Testing'}</Link>
-                <Link to="/services/earthing/maintenance" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'صيانة التأريض' : 'Earthing Maintenance'}</Link>
+                <Link to="/services/earthing-industrial" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'تأريض صناعي' : 'Industrial Earthing'}</Link>
+                <Link to="/services/earthing-soil-resistance" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'قياس مقاومة التربة' : 'Soil Resistance Testing'}</Link>
+                <Link to="/services/earthing-maintenance" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'صيانة التأريض' : 'Earthing Maintenance'}</Link>
                 <Link to="/services/earthing-systems" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'أنظمة التأريض' : 'Earthing Systems'}</Link>
               </div>
             </motion.div>

@@ -77,15 +77,15 @@ export default function EarthingIndustrialPage() {
   const breadcrumbs = [
     { name: locale === 'ar' ? 'الرئيسية' : 'Home', url: companyInfo.urls.website },
     { name: locale === 'ar' ? 'الخدمات' : 'Services', url: `${companyInfo.urls.website}/services` },
-    { name: locale === 'ar' ? 'التأريض الصناعي' : 'Industrial Earthing', url: `${companyInfo.urls.website}/services/earthing/industrial` },
+    { name: locale === 'ar' ? 'التأريض الصناعي' : 'Industrial Earthing', url: `${companyInfo.urls.website}/services/earthing-industrial` },
   ];
 
   return (
     <>
       <SEOHead
-        title={getTitleByPath('/services/earthing/industrial', locale)}
+        title={getTitleByPath('/services/earthing-industrial', locale)}
         description={d.seoDescription}
-        url={`${companyInfo.urls.website}/services/earthing/industrial`}
+        url={`${companyInfo.urls.website}/services/earthing-industrial`}
         breadcrumbs={breadcrumbs}
       />
       <main className="bg-white">
@@ -200,9 +200,9 @@ export default function EarthingIndustrialPage() {
               </div>
               <div className="flex flex-wrap justify-center gap-4 mt-8 pt-6 border-t border-white/20">
                 <p className="text-white/70 text-sm w-full mb-2">{locale === 'ar' ? 'خدمات تأريض ذات صلة' : 'Related Earthing Services'}</p>
-                <Link to="/services/earthing/soil-resistance" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'قياس مقاومة التربة' : 'Soil Resistance Testing'}</Link>
-                <Link to="/services/earthing/maintenance" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'صيانة التأريض' : 'Earthing Maintenance'}</Link>
-                <Link to="/services/earthing/specifications" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'مواصفات التأريض' : 'Earthing Specifications'}</Link>
+                <Link to="/services/earthing-soil-resistance" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'قياس مقاومة التربة' : 'Soil Resistance Testing'}</Link>
+                <Link to="/services/earthing-maintenance" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'صيانة التأريض' : 'Earthing Maintenance'}</Link>
+                <Link to="/services/earthing-specifications" className="text-white/80 hover:text-accent transition-colors text-sm">{locale === 'ar' ? 'مواصفات التأريض' : 'Earthing Specifications'}</Link>
               </div>
             </motion.div>
           </div>

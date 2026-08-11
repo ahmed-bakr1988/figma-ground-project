@@ -826,6 +826,7 @@
     }
   },
   "faq": {
+    "badge": "Frequently Asked Questions",
     "title": "FAQ",
     "subtitle": "Everything You Need to Know",
     "heroTitle": "Answers to All Your Questions",
@@ -838,10 +839,82 @@
       "maintenance": "Maintenance",
       "pricing": "Pricing"
     },
+    "general": {
+      "q1": {
+        "question": "What is lightning protection?",
+        "answer": "Lightning protection is a complete system that safely intercepts, conducts, and disperses the enormous energy of a lightning strike to the ground. It typically consists of air terminals (lightning rods), down conductors, an effective earthing network, and surge protection devices, all designed in accordance with international standards such as IEC 62305 and NFPA 780."
+      },
+      "q2": {
+        "question": "Why does my building need lightning protection?",
+        "answer": "Lightning strikes can cause fires, structural damage, loss of life, and serious harm to sensitive electronic equipment. A professionally installed system protects people and property, prevents costly downtime, and is often required by insurance policies and local building codes."
+      },
+      "q3": {
+        "question": "How do I know if my building is at risk?",
+        "answer": "We perform a lightning risk assessment in accordance with IEC 62305-2, which evaluates the lightning strike density in your area, the height and construction of your building, its contents and occupants, and its location. After the assessment we provide a clear recommendation on the level of protection required."
+      },
+      "q4": {
+        "question": "Which facilities need lightning protection?",
+        "answer": "Residential towers, industrial plants, storage facilities handling hazardous materials, data centers, hospitals, schools, mosques, telecommunication sites, and water or power infrastructure. In general, any tall, isolated, or critical structure benefits from a properly engineered protection system."
+      }
+    },
+    "installation": {
+      "q1": {
+        "question": "How is a lightning protection system installed?",
+        "answer": "Our engineers start with a site survey and an engineered design, then install air terminals on the roof, route down conductors to the earthing network, bond all metallic masses, and add surge protection devices. The entire system follows IEC 62305 and NFPA 780 and is tested and certified before handover."
+      },
+      "q2": {
+        "question": "How long does installation take?",
+        "answer": "The duration depends on the size and complexity of the facility. A typical villa or small building takes one to two days, while a large industrial or commercial facility usually takes one to three weeks, including testing and commissioning."
+      },
+      "q3": {
+        "question": "Do you provide design drawings and documentation?",
+        "answer": "Yes. Every project includes a full engineering design, calculation sheets prepared in accordance with IEC 62305, layout and single-line diagrams, material schedules, and as-built drawings. All documentation is delivered in both Arabic and English."
+      },
+      "q4": {
+        "question": "Will installation affect my building structure?",
+        "answer": "No. Our installation methods are minimally invasive. Components are anchored safely to existing structures, corrosion-resistant materials are used, and down conductors can be concealed for an aesthetically pleasing finish without compromising safety."
+      }
+    },
+    "maintenance": {
+      "q1": {
+        "question": "How often should a lightning protection system be inspected?",
+        "answer": "According to NFPA 780 and IEC 62305, the system should be inspected at least once a year. Additional inspections are recommended after a nearby lightning strike, a major storm, structural modifications, or any seismic event."
+      },
+      "q2": {
+        "question": "What does a maintenance and inspection service include?",
+        "answer": "Our inspection covers visual checks and electrical testing of air terminals, down conductors and all connections, earthing resistance measurement, continuity testing, verification of surge protection devices, and a detailed report with a compliance certificate."
+      },
+      "q3": {
+        "question": "What should I do after a lightning strike?",
+        "answer": "Contact us immediately. We will carry out an emergency inspection, re-test the earthing resistance and connections, check the surge protection devices, and replace any damaged components to keep your system fully compliant and safe."
+      }
+    },
+    "pricing": {
+      "q1": {
+        "question": "How much does a lightning protection system cost?",
+        "answer": "The cost depends on the size and type of your building, the required protection level, and the materials selected (copper or galvanized). We offer a free site visit and a detailed quotation tailored to your specific project."
+      },
+      "q2": {
+        "question": "What factors affect the price?",
+        "answer": "The main factors are building height and footprint, the risk category determined by the assessment, the number of down conductors, the type of materials, soil resistivity which influences the earthing design, and any additional surge protection requirements."
+      },
+      "q3": {
+        "question": "Do you offer maintenance contracts?",
+        "answer": "Yes. We provide annual and semi-annual maintenance contracts that include scheduled inspections, priority emergency response, and the documentation and certificates required for insurance and compliance purposes."
+      },
+      "q4": {
+        "question": "What warranty do you provide?",
+        "answer": "All our systems come with a warranty covering materials and workmanship, and we offer long-term service agreements. Typical warranties range from 5 to 10 years depending on the system type and selected materials."
+      }
+    },
     "noResults": "No matching results",
     "noResultsDesc": "Try searching with different keywords or browse categories",
+    "tryAgain": "Try searching with different keywords or browse categories",
     "cta": {
       "title": "Didn't find your answer?",
+      "subtitle": "Our expert team is ready to answer all your questions",
+      "contact": "Contact Us",
+      "call": "Call Us Now",
       "description": "Our expert team is ready to answer all your questions",
       "button": "Contact Us"
     }

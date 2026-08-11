@@ -1,5 +1,5 @@
 import React, { Suspense, lazy, memo } from 'react'
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { MobileMenuProvider, useMobileMenu } from './context/MobileMenuContext'
 import Navbar from './components/layout/Navbar'
@@ -126,11 +126,16 @@ function AppContent() {
           <Route path="/services/surge-protection" element={<SurgeProtectionPage />} />
           <Route path="/services/lightning-risk-assessment" element={<LightningRiskAssessmentPage />} />
           <Route path="/services/maintenance-inspection" element={<MaintenanceInspectionPage />} />
-          {/* Earthing Service Cluster */}
-          <Route path="/services/earthing/industrial" element={<EarthingIndustrialPage />} />
-          <Route path="/services/earthing/soil-resistance" element={<EarthingSoilResistancePage />} />
-          <Route path="/services/earthing/maintenance" element={<EarthingMaintenancePage />} />
-          <Route path="/services/earthing/specifications" element={<EarthingSpecificationsPage />} />
+          {/* Earthing Service Cluster (canonical /services/earthing-* URLs) */}
+          <Route path="/services/earthing-industrial" element={<EarthingIndustrialPage />} />
+          <Route path="/services/earthing-soil-resistance" element={<EarthingSoilResistancePage />} />
+          <Route path="/services/earthing-maintenance" element={<EarthingMaintenancePage />} />
+          <Route path="/services/earthing-specifications" element={<EarthingSpecificationsPage />} />
+          {/* Legacy /services/earthing/* URLs - redirect to canonical paths */}
+          <Route path="/services/earthing/industrial" element={<Navigate to="/services/earthing-industrial" replace />} />
+          <Route path="/services/earthing/soil-resistance" element={<Navigate to="/services/earthing-soil-resistance" replace />} />
+          <Route path="/services/earthing/maintenance" element={<Navigate to="/services/earthing-maintenance" replace />} />
+          <Route path="/services/earthing/specifications" element={<Navigate to="/services/earthing-specifications" replace />} />
           {/* Knowledge Hub */}
           <Route path="/knowledge" element={<KnowledgeHubPage />} />
           <Route path="/knowledge/:slug" element={<KnowledgeArticlePage />} />
