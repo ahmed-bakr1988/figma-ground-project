@@ -22,7 +22,7 @@ import {
 import { blogPosts } from '../data/blogPosts';
 import SEOHead from '../components/common/SEOHead';
 import companyInfo from '../config/companyInfo';
-import { getArticleSchema } from '../config/seoSchema';
+import { getArticleSchema, getFAQSchema } from '../config/seoSchema';
 
 // Simple Markdown Renderer
 const MarkdownContent = ({ content }) => {
@@ -136,6 +136,8 @@ const RelatedPostCard = ({ post, isRTL, lang }) => {
           <img
             src={post.image}
             alt={post.title[lang]}
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
           />
         </div>
@@ -238,15 +240,25 @@ export default function BlogPostPage() {
 
   // Prepare article data for Schema
   const articleData = {
+    slug: post.slug,
     title: post.title[lang],
-    description: post.excerpt[lang],
+    excerpt: post.excerpt[lang],
     image: post.image,
     url: `${companyInfo.urls.website}/blog/${post.slug}`,
-    datePublished: post.publishDate || post.date,
-    dateModified: post.modifiedDate || post.publishDate || post.date,
-    author: post.author?.[lang] || companyInfo.name[locale],
+    publishedAt: post.publishedAt,
+    updatedAt: post.updatedAt || post.publishedAt,
+    author: post.author?.name?.[lang] || companyInfo.name[locale],
+    authorRole: post.author?.role?.[lang],
+    authorAvatar: post.author?.avatar,
     category: post.category[lang],
+    tags: post.tags,
   };
+
+  const faqs = post.faq?.[lang];
+  const schemas = [getArticleSchema(articleData, locale)];
+  if (faqs && faqs.length > 0) {
+    schemas.push(getFAQSchema(faqs, locale, articleData.url));
+  }
 
   return (
     <div className="min-h-screen bg-white">
@@ -254,10 +266,12 @@ export default function BlogPostPage() {
       <SEOHead
         title={`${post.title[lang]} | ${locale === 'ar' ? 'مدونة جراوند' : 'Ground Blog'}`}
         description={post.excerpt[lang]}
-        keywords={post.tags?.[lang]?.join(', ') || (locale === 'ar' ? 'حماية صواعق, تأريض' : 'lightning protection, grounding')}
+        keywords={post.tags?.join(', ') || (locale === 'ar' ? 'حماية صواعق, تأريض' : 'lightning protection, grounding')}
         image={post.image}
+        type="article"
+        article={articleData}
         breadcrumbs={breadcrumbs}
-        schema={getArticleSchema(articleData, locale)}
+        schema={schemas}
       />
 
       {/* Breadcrumb */}
@@ -370,6 +384,27 @@ export default function BlogPostPage() {
           <div className="mb-12">
             <MarkdownContent content={post.content[lang]} />
           </div>
+
+          {/* FAQ Section (GEO) */}
+          {faqs && faqs.length > 0 && (
+            <section className="mb-12 pb-8 border-b border-gray-200">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+                {lang === 'ar' ? 'الأسئلة الشائعة' : 'Frequently Asked Questions'}
+              </h2>
+              <div className="space-y-4">
+                {faqs.map((faq, index) => (
+                  <div key={index} className="bg-gray-50 rounded-xl p-6">
+                    <h3 className="font-bold text-gray-900 mb-2 text-lg">
+                      {faq.question}
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed">
+                      {faq.answer}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Tags */}
           {post.tags && post.tags.length > 0 && (

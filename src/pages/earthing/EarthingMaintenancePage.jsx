@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Wrench, CheckCircle2, ArrowRight, Phone, ClipboardCheck, Siren, Calendar, Award } from 'lucide-react';
+import { Wrench, CheckCircle2, ArrowRight, Phone, ClipboardCheck, Siren, Calendar, Award, Activity } from 'lucide-react';
 import SEOHead from '../../components/common/SEOHead';
 import companyInfo from '../../config/companyInfo';
 import { getTitleByPath } from '../../lib/seoTitles';

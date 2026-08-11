@@ -15,7 +15,10 @@ import {
   Phone,
   Share2,
   Download,
-  ExternalLink
+  ExternalLink,
+  CheckCircle,
+  Award,
+  Zap
 } from 'lucide-react';
 import { getCaseStudyBySlug, getRelatedCaseStudies } from '../data/caseStudies';
 import SEOHead from '../components/common/SEOHead';

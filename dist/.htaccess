@@ -15,6 +15,15 @@
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
   
   # ================================
+  # Legacy Earthing Cluster URLs (301 Redirects)
+  # Old /services/earthing/* -> canonical /services/earthing-*
+  # ================================
+  RewriteRule ^services/earthing/industrial/?$ /services/earthing-industrial [L,R=301]
+  RewriteRule ^services/earthing/soil-resistance/?$ /services/earthing-soil-resistance [L,R=301]
+  RewriteRule ^services/earthing/maintenance/?$ /services/earthing-maintenance [L,R=301]
+  RewriteRule ^services/earthing/specifications/?$ /services/earthing-specifications [L,R=301]
+  
+  # ================================
   # Prerender.io Middleware for SEO
   # Crawlers get prerendered HTML, real users get the SPA
   # ================================

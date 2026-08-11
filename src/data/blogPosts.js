@@ -694,6 +694,348 @@ A protection system is not an expense, but a smart investment that protects your
     readTime: 9,
     publishedAt: '2025-11-20',
     featured: false
+  },
+  {
+    id: 6,
+    slug: 'earthing-system-inspection',
+    title: {
+      ar: 'أهمية الفحص الدوري لأنظمة التأريض في المباني التجارية',
+      en: 'The Importance of Periodic Earthing Inspections in Commercial Buildings'
+    },
+    excerpt: {
+      ar: 'دليل عملي لفحص وصيانة أنظمة التأريض: خطوات القياس، التردد المثالي، ومعايير قبول نتائج مقاومة الأرض',
+      en: 'A practical guide to inspecting and maintaining earthing systems: measurement steps, optimal frequency, and acceptance criteria for earth resistance readings'
+    },
+    content: {
+      ar: `
+# أهمية الفحص الدوري لأنظمة التأريض في المباني التجارية
+
+## لماذا يهم فحص التأريض الدوري؟
+
+نظام التأريض هو خط الدفاع الأول لحماية الأرواح والمعدات الكهربائية. مع مرور الوقت، تتغير مقاومة التربة ويهبط مستوى جودة التوصيلات، لذلك فإن الفحص الدوري ليس خياراً بل ضرورة للتأكد من أن النظام يعمل عند الحاجة.
+
+### المخاطر الناتجة عن إهمال الفحص:
+- **ارتفاع مقاومة الأرض**: يفشل النظام في تصريف التيارات الخطرة
+- **تعطل الأجهزة الحساسة**: بسبب الجهد الزائد الناتج عن ضعف التأريض
+- **الحرائق الكهربائية**: تزداد احتمالية حدوثها مع ضعف مسار التفريغ
+- **عدم الامتثال**: مخالفة اشتراطات السلامة ومتطلبات شركات التأمين
+
+## كم مرة يجب فحص نظام التأريض؟
+
+### التردد الموصى به:
+- **فحص بصري**: شهرياً، للتأكد من سلامة الموصلات والتوصيلات الظاهرة
+- **قياس مقاومة الأرض**: سنوياً على الأقل، وبعد أي تغيير في الشبكة الكهربائية
+- **فحص شامل**: كل 2-3 سنوات، أو بعد حدوث عطل كهربائي أو صاعقة مباشرة
+
+## كيف يتم قياس مقاومة التأريض؟
+
+يُستخدم جهاز قياس مقاومة الأرض (Earth Tester) وفق الطرق القياسية المعتمدة:
+
+### خطوات القياس الأساسية:
+1. فصل النظام عن مصدر الطاقة والتأكد من شروط السلامة
+2. تثبيت أوتاد القياس على المسافات المناسبة من القطب
+3. تسجيل القراءة في عدة اتجاهات وأخذ القيمة المتوسطة
+4. مقارنة النتائج بقيم القبول المعيارية وتسجيلها في سجل الصيانة
+
+## ما هي قيمة المقاومة المقبولة؟
+
+تعتمد القيمة المطلوبة على نوع المنشأة:
+
+- **المباني السكنية**: أقل من 10 أوم
+- **المباني التجارية والإدارية**: أقل من 5 أوم
+- **المنشآت الصناعية والحساسة**: أقل من 1 أوم
+- **أبراج الاتصالات والمحطات**: أقل من 0.5 أوم
+
+## علامات تحتاج تدخلاً فورياً
+
+- مقاومة أعلى من القيمة المسموحة
+- تآكل واضح في الموصلات أو أقطار التأريض
+- ارتخاء أو صدأ في نقاط التوصيل
+- تسجيل أعطال كهربائية متكررة في المنشأة
+
+## الخلاصة
+
+الفحص الدوري لنظام التأريض استثمار صغير يحمي مبنى تجارياً بأكمله. فريق متخصص وجهاز قياس معاير يمكنك من اكتشاف المشاكل قبل أن تتحول إلى كوارث مكلفة.
+
+> **نصيحة**: احتفظ بسجل للقراءات كل عام؛ فانخفاض القيم المستمر مؤشر صحي، بينما الارتفاع المفاجئ إنذار مبكر.
+      `,
+      en: `
+# The Importance of Periodic Earthing Inspections in Commercial Buildings
+
+## Why Periodic Earthing Inspection Matters
+
+The earthing system is the first line of defense protecting both people and electrical equipment. Over time, soil resistivity changes and connection quality degrades, so periodic inspection is not optional — it is essential to ensure the system works when it is needed.
+
+### Risks of Neglecting Inspection:
+- **Rising earth resistance**: The system fails to discharge dangerous currents
+- **Damage to sensitive equipment**: Caused by overvoltage from weak earthing
+- **Electrical fires**: More likely when the discharge path is weak
+- **Non-compliance**: Breaching safety requirements and insurance conditions
+
+## How Often Should You Inspect an Earthing System?
+
+### Recommended Frequency:
+- **Visual inspection**: Monthly, to check the condition of visible conductors and connections
+- **Earth resistance measurement**: At least annually, and after any change to the electrical network
+- **Comprehensive inspection**: Every 2-3 years, or after an electrical fault or a direct lightning strike
+
+## How is Earth Resistance Measured?
+
+An earth tester is used following approved standard methods:
+
+### Basic Measurement Steps:
+1. Isolate the system from the power source and verify safety conditions
+2. Place the test stakes at the correct spacing from the electrode
+3. Record readings in several directions and take the average value
+4. Compare the results against standard acceptance values and log them
+
+## What is the Acceptable Resistance Value?
+
+The required value depends on the facility type:
+
+- **Residential buildings**: less than 10 ohms
+- **Commercial and office buildings**: less than 5 ohms
+- **Industrial and sensitive facilities**: less than 1 ohm
+- **Telecom towers and substations**: less than 0.5 ohms
+
+## Signs That Require Immediate Action
+
+- Resistance higher than the permitted value
+- Visible corrosion on conductors or earth electrodes
+- Loose or rusted connection points
+- Repeated electrical faults in the facility
+
+## Conclusion
+
+Periodic earthing inspection is a small investment that protects an entire commercial building. With a specialized team and a calibrated tester, you can detect problems before they become costly disasters.
+
+> **Tip**: Keep a log of readings every year — a steadily decreasing value is healthy, while a sudden rise is an early warning.
+      `
+    },
+    author: {
+      name: { ar: 'م. عمر فاروق', en: 'Eng. Omar Farouk' },
+      role: { ar: 'مهندس أنظمة التأريض', en: 'Earthing Systems Engineer' },
+      avatar: '/assets/images/blog/persons/person09.webp'
+    },
+    category: { ar: 'دلائل عملية', en: 'Practical Guides' },
+    tags: ['فحص', 'صيانة', 'تأريض', 'قياس', 'أمان'],
+    image: '/assets/images/blog/photo-posts/earthing-system-inspection.webp',
+    readTime: 5,
+    publishedAt: '2026-07-20',
+    featured: false,
+    faq: {
+      ar: [
+        {
+          question: 'ما هي قيمة مقاومة التأريض المقبولة للمباني التجارية؟',
+          answer: 'يُنصح بأن تكون مقاومة نظام التأريض في المباني التجارية أقل من 5 أوم، وفقاً للمعايير الدولية IEC 60364 و NEC.'
+        },
+        {
+          question: 'كم مرة يجب قياس مقاومة التأريض؟',
+          answer: 'يوصى بقياس مقاومة التأريض سنوياً على الأقل، مع فحص بصري شهري، وبعد أي صاعقة مباشرة أو تغيير في الشبكة الكهربائية.'
+        },
+        {
+          question: 'ما هو جهاز قياس مقاومة التأريض؟',
+          answer: 'هو جهاز (Earth Tester) يمرر تياراً صغيراً بين القطب وأوتاد قياس خارجية، ويحسب مقاومة الأرض بطريقة سقوط الجهد الثلاثية أو الرباعية.'
+        },
+        {
+          question: 'هل يمكن أن تتحسن مقاومة التأريض بعد أعمال الإصلاح؟',
+          answer: 'نعم، معالجة التآكل وإحكام التوصيلات أو إضافة أقطار مساعدة تؤدي غالباً إلى خفض المقاومة إلى الحدود المقبولة.'
+        }
+      ],
+      en: [
+        {
+          question: 'What is the acceptable earthing resistance for commercial buildings?',
+          answer: 'The earthing system resistance in commercial buildings should be less than 5 ohms, according to IEC 60364 and NEC standards.'
+        },
+        {
+          question: 'How often should earthing resistance be measured?',
+          answer: 'We recommend measuring earthing resistance at least annually, with a monthly visual inspection and after any direct lightning strike or electrical network change.'
+        },
+        {
+          question: 'What is an earth resistance tester?',
+          answer: 'It is an Earth Tester device that injects a small current between the electrode and external test stakes, calculating earth resistance using the three-point or four-point fall-of-potential method.'
+        },
+        {
+          question: 'Can earthing resistance improve after repair work?',
+          answer: 'Yes, treating corrosion, tightening connections, or adding auxiliary electrodes usually reduces the resistance to acceptable levels.'
+        }
+      ]
+    }
+  },
+  {
+    id: 7,
+    slug: 'lightning-protection-conductors-guide',
+    title: {
+      ar: 'معايير اختيار الموصلات الهوائية لمنظومات الحماية من الصواعق',
+      en: 'Selection Criteria for Air Conductors in Lightning Protection Systems'
+    },
+    excerpt: {
+      ar: 'كيف تختار المقطع والمادة الصحيحة للموصلات الهوائية؟ دليل فني مبسط وفق معايير IEC 62305',
+      en: 'How to choose the right cross-section and material for air conductors? A simplified technical guide per IEC 62305'
+    },
+    content: {
+      ar: `
+# معايير اختيار الموصلات الهوائية لمنظومات الحماية من الصواعق
+
+## لماذا الموصلات الهوائية مهمة؟
+
+الموصلات الهوائية (Air Conductors) هي المسار الذي يمر عبره تيار الصاعقة من قضيب الالتقاط إلى نظام التأريض. اختيار المقطع والمادة الصحيحة يحدد قدرة المنظومة على تحمل التيار العالي دون انصهار أو تطاير شرارات.
+
+## المعايير المرجعية
+
+يُصمَّم اختيار الموصلات وفق المعايير الدولية، وأهمها IEC 62305، الذي يحدد الحد الأدنى لمقاطع الموصلات وفق مستوى الحماية المطلوب.
+
+### مستويات الحماية حسب IEC 62305:
+- **المستوى الأول (LPL I)**: أعلى حماية للمنشآت الحساسة والحرجة
+- **المستوى الثاني (LPL II)**: المباني التجارية الكبيرة
+- **المستوى الثالث والرابع (LPL III/IV)**: المباني العامة العادية
+
+## مادة الموصل: النحاس أم الألمنيوم؟
+
+### النحاس:
+- توصيلية كهربائية أعلى ومقاومة أومية أقل
+- مقاومة ممتازة للتآكل، خاصة في البيئات الصناعية
+- عمر افتراضي أطول لكن تكلفة أعلى
+
+### الألمنيوم:
+- أخف وزناً وأقل تكلفة
+- يتطلب مقاطع أكبر لنفس السعة
+- يحتاج وصلات خاصة عند التوصيل مع النحاس لتجنب التآكل الجلفاني
+
+## المقاطع القياسية للموصلات
+
+وفق الممارسات القياسية المعتمدة:
+
+- **موصل هابط نحاسي**: 50 مم² هو الحد الأدنى للاستخدام المكشوف
+- **موصل هابط ألمنيوم**: 70 مم² كحد أدنى
+- **شريط التأريض**: نحاسي 25×3 مم أو المكافئ الألمنيومي
+- **أقطار التأريض**: مغطاة بالنحاس بقطر لا يقل عن 14 مم
+
+## قواعد التركيب الصحيحة
+
+- **المسار الأقصر**: استخدم أقصر وأكثر مسار استقامة ممكناً
+- **تجنب الزوايا الحادة**: لا تقلل نصف قطر الانحناء عن 20 سم
+- **التثبيت الآمن**: مشابك كل متر أفقي و 0.5 متر رأسي تقريباً
+- **ربط المعادن**: كل الأجزاء المعدنية الكبيرة يجب ربطها بالموصل الهابط
+
+## اعتبارات إضافية
+
+- **الربط بين الموصلات**: استخدم اللحام الإكسوثرمي أو الوصلات البرشامية المعتمدة
+- **الحماية الميكانيكية**: غمد واقٍ للموصلات في المناطق المعرضة للتلف
+- **نقطة الاختبار**: وسوم واضحة لتسهيل قياس مقاومة التأريض دورياً
+
+## الخلاصة
+
+اختيار الموصل الهوائي الصحيح ليس مجرد اختيار مادة ومقطع، بل قرار هندسي يراعي نوع المنشأة ومستوى الحماية والبيئة المحيطة. الالتزام الصارم بـ IEC 62305 يضمن منظومة آمنة تدوم لعقود.
+
+> **تذكير**: راجع مواصفات الموصلات مع كل فحص دوري للمنظومة.
+      `,
+      en: `
+# Selection Criteria for Air Conductors in Lightning Protection Systems
+
+## Why Air Conductors Matter
+
+Air conductors are the path through which the lightning current travels from the air terminal to the earthing system. Choosing the correct cross-section and material determines the system's ability to carry high currents without melting or arcing.
+
+## Reference Standards
+
+Conductor selection is designed according to international standards, most importantly IEC 62305, which sets the minimum conductor cross-sections according to the required protection level.
+
+### Protection Levels per IEC 62305:
+- **Level I (LPL I)**: Highest protection for sensitive and critical facilities
+- **Level II (LPL II)**: Large commercial buildings
+- **Level III/IV (LPL III/IV)**: Ordinary public buildings
+
+## Conductor Material: Copper or Aluminium?
+
+### Copper:
+- Higher electrical conductivity and lower ohmic resistance
+- Excellent corrosion resistance, especially in industrial environments
+- Longer service life but higher cost
+
+### Aluminium:
+- Lighter and more cost-effective
+- Requires larger cross-sections for the same capacity
+- Needs special connectors when joined to copper to avoid galvanic corrosion
+
+## Standard Conductor Cross-Sections
+
+According to approved standard practices:
+
+- **Copper down conductor**: 50 mm² is the minimum for exposed use
+- **Aluminium down conductor**: 70 mm² minimum
+- **Earth tape**: 25x3 mm copper or the aluminium equivalent
+- **Earth electrodes**: copper-bonded, at least 14 mm in diameter
+
+## Correct Installation Rules
+
+- **Shortest path**: Use the shortest and most direct route possible
+- **Avoid sharp bends**: Do not reduce the bend radius below 20 cm
+- **Secure fixing**: Clamps every 1 meter horizontally and 0.5 meter vertically
+- **Metallic bonding**: All large metallic parts must be bonded to the down conductor
+
+## Additional Considerations
+
+- **Conductor joints**: Use exothermic welding or approved bolted connectors
+- **Mechanical protection**: Protective sheathing for conductors in damage-prone areas
+- **Test points**: Clear markers to ease periodic earth resistance measurement
+
+## Conclusion
+
+Selecting the right air conductor is not just picking a material and cross-section — it is an engineering decision that considers facility type, protection level, and the surrounding environment. Strict compliance with IEC 62305 ensures a safe system that lasts for decades.
+
+> **Reminder**: Review conductor specifications with every periodic system inspection.
+      `
+    },
+    author: {
+      name: { ar: 'م. أحمد سمير', en: 'Eng. Ahmed Samir' },
+      role: { ar: 'مهندس تصميم', en: 'Design Engineer' },
+      avatar: '/assets/images/blog/persons/person-03.webp'
+    },
+    category: { ar: 'دلائل عملية', en: 'Practical Guides' },
+    tags: ['موصلات', 'صواعق', 'IEC 62305', 'تصميم', 'حماية'],
+    image: '/assets/images/blog/photo-posts/lightning-protection-conductors-guide.webp',
+    readTime: 7,
+    publishedAt: '2026-07-25',
+    featured: false,
+    faq: {
+      ar: [
+        {
+          question: 'ما هو الحد الأدنى لمقطع الموصل الهابط النحاسي؟',
+          answer: 'الحد الأدنى للموصل النحاسي المكشوف هو 50 مم² وفق الممارسات المعيارية ومعيار IEC 62305.'
+        },
+        {
+          question: 'لماذا يفضل النحاس في الموصلات الهوائية؟',
+          answer: 'لأنه يتمتع بتوصيلية أعلى ومقاومة ممتازة للتآكل، رغم تكلفته الأعلى مقارنة بالألمنيوم.'
+        },
+        {
+          question: 'ما الفرق بين موصل الهبوط ونظام التأريض؟',
+          answer: 'موصل الهبوط ينقل تيار الصاعقة من قضيب الالتقاط نحو الأرض، بينما نظام التأريض يبدد التيار داخل التربة عبر الأقطار.'
+        },
+        {
+          question: 'هل يمكن توصيل النحاس مع الألمنيوم مباشرة؟',
+          answer: 'لا يُنصح بالتوصيل المباشر بسبب التآكل الجلفاني؛ يجب استخدام وصلات ثنائية المعدن معتمدة.'
+        }
+      ],
+      en: [
+        {
+          question: 'What is the minimum cross-section for a copper down conductor?',
+          answer: 'The minimum for an exposed copper conductor is 50 mm² per standard practices and IEC 62305.'
+        },
+        {
+          question: 'Why is copper preferred for air conductors?',
+          answer: 'Because it offers higher conductivity and excellent corrosion resistance, despite its higher cost compared to aluminium.'
+        },
+        {
+          question: 'What is the difference between a down conductor and an earthing system?',
+          answer: 'A down conductor carries the lightning current from the air terminal toward the ground, while the earthing system dissipates the current into the soil through electrodes.'
+        },
+        {
+          question: 'Can copper and aluminium be connected directly?',
+          answer: 'Direct connection is not recommended due to galvanic corrosion; certified bimetallic connectors should be used.'
+        }
+      ]
+    }
   }
 ];
 

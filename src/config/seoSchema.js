@@ -162,11 +162,12 @@ export const getAllServicesSchema = (locale = 'ar') => ({
 
 /**
  * FAQ Schema - للأسئلة الشائعة
+ * (url اختياري للسماح بمعرّف فريد لكل صفحة تحتوي أسئلة شائعة)
  */
-export const getFAQSchema = (faqs, locale = 'ar') => ({
+export const getFAQSchema = (faqs, locale = 'ar', url = `${companyInfo.urls.website}/faq`) => ({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  '@id': `${companyInfo.urls.website}/faq`,
+  '@id': url,
   mainEntity: faqs.map((faq) => ({
     '@type': 'Question',
     name: faq.question,
@@ -178,34 +179,52 @@ export const getFAQSchema = (faqs, locale = 'ar') => ({
 });
 
 /**
- * Article Schema - لمقالات المدونة
+ * Article Schema - لمقالات المدونة (BlogPosting)
+ * يدعم قراءة الحقول المرسلة من BlogPostPage مع تراجع آمن للقيم البديلة
  */
-export const getArticleSchema = (article, locale = 'ar') => ({
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  '@id': `${companyInfo.urls.website}/blog/${article.slug}`,
-  headline: article.title,
-  description: article.excerpt,
-  image: article.image,
-  datePublished: article.publishedAt,
-  dateModified: article.updatedAt || article.publishedAt,
-  author: {
-    '@type': 'Person',
-    name: article.author || 'فريق جراوند تك',
-  },
-  publisher: {
-    '@type': 'Organization',
-    name: companyInfo.name[locale],
-    logo: {
-      '@type': 'ImageObject',
-      url: companyInfo.urls.logo,
+export const getArticleSchema = (article, locale = 'ar') => {
+  const articleUrl =
+    article.url || (article.slug ? `${companyInfo.urls.website}/blog/${article.slug}` : companyInfo.urls.website);
+  const publishedAt = article.publishedAt || article.datePublished || article.date;
+  const updatedAt = article.updatedAt || article.dateModified || article.modifiedDate || publishedAt;
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    '@id': articleUrl,
+    headline: article.title,
+    description: article.excerpt || article.description,
+    image: article.image,
+    datePublished: publishedAt,
+    dateModified: updatedAt,
+    author: {
+      '@type': 'Person',
+      name: article.author || companyInfo.name[locale],
+      ...(article.authorRole ? { jobTitle: article.authorRole } : {}),
+      ...(article.authorAvatar ? { image: article.authorAvatar } : {}),
     },
-  },
-  mainEntityOfPage: {
-    '@type': 'WebPage',
-    '@id': `${companyInfo.urls.website}/blog/${article.slug}`,
-  },
-});
+    publisher: {
+      '@type': 'Organization',
+      name: companyInfo.name[locale],
+      logo: {
+        '@type': 'ImageObject',
+        url: companyInfo.urls.logo,
+        width: 512,
+        height: 512,
+      },
+    },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': articleUrl,
+    },
+    ...(article.category ? { articleSection: article.category } : {}),
+    ...(Array.isArray(article.tags) ? { keywords: article.tags.join(', ') } : {}),
+    inLanguage: locale === 'ar' ? 'ar-EG' : 'en-US',
+    isPartOf: {
+      '@id': `${companyInfo.urls.website}/#website`,
+    },
+  };
+};
 
 /**
  * BreadcrumbList Schema
