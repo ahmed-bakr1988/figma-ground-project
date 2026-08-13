@@ -131,7 +131,7 @@ const companyInfo = {
   // روابط السوشيال ميديا
   // ================================
   social: {
-    facebook: 'https://www.facebook.com/groundeg',
+    facebook: 'https://www.facebook.com/share/184ohEGv7e/',
     twitter: 'https://twitter.com/groundeg',
     linkedin: 'https://www.linkedin.com/in/ground-tech-4831063a1/',
     instagram: 'https://www.instagram.com/groundtech.eg',
