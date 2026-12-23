@@ -68,33 +68,6 @@ export default function AboutUsPage() {
     }
   ];
 
-  const teamMembers = [
-    {
-      nickname: t('aboutPage.team.member1.nickname'),
-      name: t('aboutPage.team.member1.name'),
-      role: t('aboutPage.team.member1.role'),
-      image: '/assets/images/person/oaner-Image-1.webp'
-    },
-    {
-      nickname: t('aboutPage.team.member2.nickname'),
-      name: t('aboutPage.team.member2.name'),
-      role: t('aboutPage.team.member2.role'),
-      image: '/assets/images/person/oaner-Image-2.webp'
-    },
-    {
-      nickname: t('aboutPage.team.member3.nickname'),
-      name: t('aboutPage.team.member3.name'),
-      role: t('aboutPage.team.member3.role'),
-      image: '/assets/images/person/oaner-Image-3.webp'
-    },
-    {
-      nickname: t('aboutPage.team.member4.nickname'),
-      name: t('aboutPage.team.member4.name'),
-      role: t('aboutPage.team.member4.role'),
-      image: '/assets/images/person/oaner-Image-4.webp'
-    }
-  ];
-
   const achievements = [
     { icon: Users, value: '2,500+', label: t('aboutPage.achievements.clients') },
     { icon: Award, value: '50+', label: t('aboutPage.achievements.awards') },
@@ -386,58 +359,6 @@ export default function AboutUsPage() {
                 </motion.div>
               ))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Team Section */}
-      <section id="team" className="py-20 px-6 lg:px-16 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-2 mb-4 px-4 py-2 bg-primary/10 rounded-full">
-              <span className="text-accent font-semibold uppercase tracking-wider text-sm">
-                {t('aboutPage.team.badge')}
-              </span>
-            </div>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-              {t('aboutPage.team.title')}
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              {t('aboutPage.team.description')}
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {teamMembers.map((member, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                viewport={{ once: true }}
-                className="group"
-              >
-                <div className="relative overflow-hidden rounded-2xl mb-4 aspect-[4/5] bg-gray-100">
-                  <img
-                    src={member.image}
-                    alt={member.name}
-                    className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
-                    style={{
-                      objectFit: 'cover',
-                      objectPosition: 'center'
-                    }}
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                </div>
-
-                <h3 className="text-xl font-bold text-gray-900 mb-1">
-                  {member.nickname} / {member.name}
-                </h3>
-                <p className="text-accent font-medium">
-                  {member.role}
-                </p>
-              </motion.div>
-            ))}
           </div>
         </div>
       </section>

@@ -15,7 +15,6 @@ const AboutSection = lazy(() => import('./components/sections/AboutSection'))
 const ServicesSection = lazy(() => import('./components/sections/ServicesSection'))
 const ProjectsSection = lazy(() => import('./components/sections/ProjectsSection'))
 const StatsSection = lazy(() => import('./components/tools/StatsSection'))
-const TestimonialsSection = lazy(() => import('./components/sections/TestimonialsSection'))
 const ContactSection = lazy(() => import('./components/sections/ContactSection'))
 
 // ⚡ Lazy load non-critical UI components (deferred)
@@ -95,9 +94,6 @@ function HomePage() {
         </div>
         <div className="below-fold">
           <ProjectsSection />
-        </div>
-        <div className="below-fold">
-          <TestimonialsSection />
         </div>
         <div className="below-fold">
           <ContactSection />
